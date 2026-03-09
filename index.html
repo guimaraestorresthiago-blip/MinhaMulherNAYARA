@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayara ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <main class="hero">
+    <section class="hero-card fade-up">
+      <p class="mini-title">um site feito com amor</p>
+      <h1 class="main-name">Nayara</h1>
+
+      <p class="hero-text">
+        Desde <strong>04/12/2025</strong>, meus dias ficaram mais leves, mais bonitos e mais felizes.
+        Esse cantinho é só para lembrar o quanto você é especial para mim.
+      </p>
+
+      <div class="counter-box">
+        <h2>Estamos juntos há</h2>
+
+        <div class="counter-grid">
+          <div class="counter-item">
+            <span id="dias">0</span>
+            <small>dias</small>
+          </div>
+
+          <div class="counter-item">
+            <span id="horas">0</span>
+            <small>horas</small>
+          </div>
+
+          <div class="counter-item">
+            <span id="minutos">0</span>
+            <small>minutos</small>
+          </div>
+
+          <div class="counter-item">
+            <span id="segundos">0</span>
+            <small>segundos</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="carta.html">Ler minha carta ❤️</a>
+      </div>
+    </section>
+
+    <section class="gallery-section fade-up delay-1">
+      <div class="section-top">
+        <span class="section-tag">suas fotos</span>
+        <h2>Porque você é linda em cada detalhe</h2>
+      </div>
+
+      <div class="slider-wrapper">
+        <button class="nav-arrow" id="prevSlide" aria-label="foto anterior">‹</button>
+
+        <div class="slider-card">
+          <img id="slideImage" src="imagenskk/foto1.jpg" alt="Foto da Nayara">
+          <div class="slider-overlay">
+            <p id="slideCaption">Você é meu sorriso favorito.</p>
+          </div>
+        </div>
+
+        <button class="nav-arrow" id="nextSlide" aria-label="próxima foto">›</button>
+      </div>
+
+      <div class="thumb-grid">
+        <img src="imagenskk/foto1.jpg" alt="Foto 1 da Nayara" class="thumb active-thumb" data-index="0">
+        <img src="imagenskk/foto2.jpg" alt="Foto 2 da Nayara" class="thumb" data-index="1">
+        <img src="imagenskk/foto3.jpg" alt="Foto 3 da Nayara" class="thumb" data-index="2">
+        <img src="imagenskk/foto4.jpg" alt="Foto 4 da Nayara" class="thumb" data-index="3">
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="close-lightbox" id="closeLightbox" aria-label="fechar foto">×</button>
+    <img id="lightboxImage" src="" alt="Foto ampliada da Nayara">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
